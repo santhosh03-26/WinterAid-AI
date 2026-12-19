@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+
+# Production build outputs
+dist/
+frontend/dist/
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Local dev database & environment secrets
+backend/local_data.json
+.env
+.env.local
+frontend/.env
+frontend/.env.local
+
+# AWS SAM build artifacts & local config
+.aws-sam/
+infra/samconfig.toml
+
+# OS & editor files
+.DS_Store
+*.log
